@@ -14,6 +14,9 @@ The connection can stay open even when camera updates stop. To avoid showing an 
 - [Added live observations, object history, and a detail view](https://github.com/yousifhack/drone-control-center/commit/2b3daafb5ddcb1869ecc3f16ea46e2d44c689cb4)
 - [Added a settings dialog that remembers display preferences](https://github.com/yousifhack/drone-control-center/commit/f8da21601761ac6b1c552b6b8f14fac68a7151cd)
 
+<img width="2504" height="1468" alt="image" src="https://github.com/user-attachments/assets/52bd2c6f-08e2-4691-ac70-cafe4281c400" />
+
+
 ## Upstream QGroundControl
 
 The flight controls, map, telemetry, and mission planner come from [QGroundControl](https://github.com/mavlink/qgroundcontrol).
